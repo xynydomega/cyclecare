@@ -1,10 +1,10 @@
-from gui.cycle_gui import CycleGUI
+from gui.auth_gui import AuthApp
 import tkinter as tk
 
 
 def main():
     root = tk.Tk()
-    app = CycleGUI(root)
+    AuthApp(root)
     root.mainloop()
 
 

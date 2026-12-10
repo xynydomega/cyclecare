@@ -1,2 +1,9 @@
 pytest
 python-dotenv
+tkcalendar
+fastapi
+uvicorn
+supabase
+pydantic-settings
+email-validator
+httpx
